@@ -25,6 +25,7 @@ test-results/
 
 # Env & Uploads
 .env
+.netlify/
 backend/.env
 frontend/.env
 backend/uploads/

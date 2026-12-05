@@ -110,6 +110,10 @@ npm run dev
 docker compose up --build
 ```
 
+### Netlify Cloud Deployment (Global Live App)
+TrustChain AI also includes [netlify.toml](netlify.toml) and a Netlify Functions + Netlify Blobs API layer ([netlify/functions/api.mts](netlify/functions/api.mts)), allowing the entire frontend and backend API to run live on Netlify with zero external server dependencies.
+
+
 ---
 
 ## 6. Documentation Index
