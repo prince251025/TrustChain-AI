@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply font-sans transition-colors duration-200;
+  }
+}
+
+.react-flow__node {
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+.react-flow__controls button {
+  background-color: #111c3a !important;
+  color: #e2e8f0 !important;
+  border-color: #1e293b !important;
+}
+
+html:not(.dark) .react-flow__controls button {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+  border-color: #e2e8f0 !important;
+}
